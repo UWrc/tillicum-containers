@@ -43,7 +43,7 @@ We’d love your feedback to help improve this tutorial and future Tillicum trai
 
 ## Additional Resources
 
-- [Tillicum Documentation](https://hyak.uw.edu/docs/tillicum/)
+- [Tillicum Documentation](https://hyak.uw.edu/docs/systems/tillicum/get-started)
 - [Apptainer User Guide](https://apptainer.org/docs/user/main/)
 - [Containers tutorial for Hyak Klone](https://hyak.uw.edu/docs/hyak101/containers/syllabus)
 
