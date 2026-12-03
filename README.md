@@ -30,7 +30,7 @@ Each topic in this tutorial is contained in its own Markdown file for easy navig
    - **HIGHLY RECOMMENDED** - [DockerHub](https://hub.docker.com/)
    - **HIGHLY RECOMMENDED** - [NVIDIA NGC](https://catalog.ngc.nvidia.com/containers?filters=&orderBy=weightPopularDESC&query=&page=&pageSize=)
       and [For NVIDIA Containers for AI specifically](https://catalog.ngc.nvidia.com/?filters=&orderBy=weightPopularDESC&query=&page=&pageSize=)
-   - [BioContainers](https://biocontainers.pro/registry)
+   - [BioContainers](https://github.com/BioContainers)
    - Google search: "your-software-name Dockerfile"
 
 ## Video
