@@ -1,6 +1,6 @@
 # Hands-on Exercise: Pytorch Container Customization 
 
-This hands-on exercise allows you to practice using the common Apptainer commands to customize a container pulled from the [NVIDIA NGC](https://catalog.ngc.nvidia.com/containers?filters=&orderBy=weightPopularDESC&query=&page=&pageSize=) and run an image classification inference using one of Tillicum's common datasets, [ImageNet](https://hyak.uw.edu/docs/data-commons/imagenet). Additionally, you will submit the inference as a job to be executed without supervision to Tillicum's Job Scheduler, Slurm. 
+This hands-on exercise allows you to practice using the common Apptainer commands to customize a container pulled from the [NVIDIA NGC](https://catalog.ngc.nvidia.com/containers?filters=&orderBy=weightPopularDESC&query=&page=&pageSize=) and run an image classification inference using one of Tillicum's common datasets, [ImageNet](https://hyak.uw.edu/docs/resources/data-commons/imagenet). Additionally, you will submit the inference as a job to be executed without supervision to Tillicum's Job Scheduler, Slurm. 
 
 > 🎯 **GOAL:** Learn how to customize a GPU-enabled PyTorch container, run image classification on a shared dataset, monitor GPU activity, and submit the workflow as a batch job using Slurm on Tillicum.
 
@@ -50,9 +50,9 @@ You should see GPU details (e.g., NVIDIA H200 with driver and CUDA versions)
 
 Tillicum has cluster-wide, shared dataset storage referred to as Data Commons under `/gpfs/datasets/`.
 
-The purpose of the Data Commons is to provide a central location for datasets being used by multiple groups, to avoid hosting the same dataset multiple times in separate group directories. The Tillicum support team is taking requires to host additional datasets. [Please review the requirements](https://hyak.uw.edu/docs/data-commons/requirements) to nominate datasets for hosting if that is of interest fo your research group. 
+The purpose of the Data Commons is to provide a central location for datasets being used by multiple groups, to avoid hosting the same dataset multiple times in separate group directories. The Tillicum support team is taking requires to host additional datasets. [Please review the requirements](https://hyak.uw.edu/docs/resources/data-commons/requirements#requirements) to nominate datasets for hosting if that is of interest fo your research group. 
 
-We'll use images from the [ImageNet](https://hyak.uw.edu/docs/data-commons/imagenet) dataset for this exercise. 
+We'll use images from the [ImageNet](https://hyak.uw.edu/docs/resources/data-commons/imagenet) dataset for this exercise. 
 
 > 📝 Note: Pytorch has specific functions to use ImageNet for various tasks, but we won't be reviewing those today. You can read [instructions on the ImageNet function within PyTorch here](https://pytorch.org/vision/stable/generated/torchvision.datasets.ImageNet.html). 
 

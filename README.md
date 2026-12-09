@@ -30,7 +30,7 @@ Each topic in this tutorial is contained in its own Markdown file for easy navig
    - **HIGHLY RECOMMENDED** - [DockerHub](https://hub.docker.com/)
    - **HIGHLY RECOMMENDED** - [NVIDIA NGC](https://catalog.ngc.nvidia.com/containers?filters=&orderBy=weightPopularDESC&query=&page=&pageSize=)
       and [For NVIDIA Containers for AI specifically](https://catalog.ngc.nvidia.com/?filters=&orderBy=weightPopularDESC&query=&page=&pageSize=)
-   - [BioContainers](https://biocontainers.pro/registry)
+   - [BioContainers](https://github.com/BioContainers)
    - Google search: "your-software-name Dockerfile"
 
 ## Video
@@ -43,9 +43,9 @@ We’d love your feedback to help improve this tutorial and future Tillicum trai
 
 ## Additional Resources
 
-- [Tillicum Documentation](https://hyak.uw.edu/docs/tillicum/)
+- [Tillicum Documentation](https://hyak.uw.edu/docs/systems/tillicum/get-started)
 - [Apptainer User Guide](https://apptainer.org/docs/user/main/)
-- [Containers tutorial for Hyak Klone](https://hyak.uw.edu/docs/hyak101/containers/syllabus)
+- [Containers tutorial for Hyak Klone](https://hyak.uw.edu/docs/tutorials/containers/syllabus/)
 
 ### Containers Reading
    - [What are Containers? from Google Cloud](https://cloud.google.com/learn/what-are-containers)

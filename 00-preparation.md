@@ -20,7 +20,7 @@ If successful, you should see a prompt like:
 ## Create Your Working Directory
 
 All tutorial exercises will be done in your own working directory.
-We recommend starting your working directory in a filesystem location where you have a large storage quota, rather than starting in your Home directory (limited to 10 GB; [Click here to learn more about storage limits on Tillicum](https://hyak.uw.edu/docs/tillicum/storage#user-storage)). 
+We recommend starting your working directory in a filesystem location where you have a large storage quota, rather than starting in your Home directory (limited to 10 GB; [Click here to learn more about storage limits on Tillicum](https://hyak.uw.edu/docs/systems/tillicum/storage)). 
 
 For this tutorial, we will use Tillicum's free community storage under `/gpfs/scrubbed` for the working directory.
 
